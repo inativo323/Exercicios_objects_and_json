@@ -4,6 +4,8 @@ function assembleAnObject(name, age) {
     name: "Brendo",
     age: 33,
    } 
+
+   return data;
 }
 
 console.log(assembleAnObject());
