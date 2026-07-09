@@ -1,8 +1,8 @@
 function assembleAnObject(name, age) {
     //code aqui
    const data = {
-    name: "Brendo",
-    age: 33,
+    name: "Tadeu",
+    age: 21,
    } 
 
    return data;
