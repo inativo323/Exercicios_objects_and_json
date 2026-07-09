@@ -1,5 +1,12 @@
 function sumAges(people) {
     //code aqui
+
+    const totalAge = people.reduce((value, user) => {
+        return value + user.idade;
+    }, 0);
+
+   
+    return totalAge;
 }
 
 const people = [
