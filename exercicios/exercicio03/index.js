@@ -8,7 +8,7 @@ function olderPerson(personOne, personTwo) {
 
     // const value = personOne.idade > personTwo.idade ? personOne : PersonTwo;
 
-    const value = personOne.idade > personTwo.idade ? personOne.name : PersonTwo.name;
+    const value = personOne.idade > personTwo.idade ? personOne.name : personTwo.name;
 
     
     return value;

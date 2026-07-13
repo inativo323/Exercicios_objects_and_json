@@ -1,6 +1,6 @@
 function displayTheRequestedField(person, field) {
   //code aqui
-  return person.name;
+  return person[field];
 }
 
 const person = {
