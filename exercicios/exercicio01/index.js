@@ -1,14 +1,14 @@
 function assembleAnObject(name, age) {
     //code aqui
    const data = {
-    name: "Tadeu",
-    age: 21,
+    nome: name,
+    idade: age,
    } 
 
    return data;
 }
 
-console.log(assembleAnObject());
+console.log(assembleAnObject("marcos", 30));
 
 //não apague
 module.exports = {

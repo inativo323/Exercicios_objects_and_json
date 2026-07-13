@@ -1,6 +1,8 @@
-function displayTheRequestedField(person, field) {
+function displayTheRequestedField(person,field) {
   //code aqui
-  return person.name;
+  return person[field];
+
+  // retorna o que for pedido no conole 
 }
 
 const person = {
@@ -9,7 +11,7 @@ const person = {
   trabalho: "Desenvolvedor",
 };
 
-console.log(displayTheRequestedField(person, "name"));
+console.log(displayTheRequestedField(person, "trabalho"));
 
 //não apague
 module.exports = {
